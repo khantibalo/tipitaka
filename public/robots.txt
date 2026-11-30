@@ -15,3 +15,19 @@ Disallow: /toc/collections/item/
 Disallow: /*/p/*
 Disallow: /*/s/*
 
+User-agent: meta-webindexer
+Disallow: /toc/full/
+Disallow: /node/pali/
+Disallow: /p/
+Disallow: /bookmarks
+Disallow: /node/bookmark/
+Disallow: /toc/tags
+Disallow: /dictionary
+Disallow: /term/
+Disallow: /statistics/
+Disallow: /search
+Disallow: /quote/sentenceid/
+Disallow: /user/
+Disallow: /toc/collections/item/
+Disallow: /*/p/*
+Disallow: /*/s/*
