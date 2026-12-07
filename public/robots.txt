@@ -14,6 +14,7 @@ Disallow: /user/
 Disallow: /toc/collections/item/
 Disallow: /*/p/*
 Disallow: /*/s/*
+Disallow: /node/bookmark/
 
 User-agent: meta-webindexer
 Disallow: /toc/full/
@@ -31,6 +32,8 @@ Disallow: /user/
 Disallow: /toc/collections/item/
 Disallow: /*/p/*
 Disallow: /*/s/*
+Disallow: /node/bookmark/
+
 
 User-agent: meta-externalagent
 Disallow: /toc/full/
@@ -52,4 +55,4 @@ Disallow: /statistics.js
 Disallow: /icons.svg
 Disallow: /favicon.png
 Disallow: /styles.css
-
+Disallow: /node/bookmark/
